@@ -3,23 +3,23 @@
   "channels": {
     "phone": {
       "packageName": "com.cineghor.mobile",
-      "versionName": "1.3.37",
-      "versionCode": 51,
+      "versionName": "1.3.39",
+      "versionCode": 53,
       "minSdk": 26,
-      "size": 7260507,
-      "sha256": "9d1e302f109e2b34f5dbbc81aa948ca46fc3dbe05e70c36260b76c737ab86e9a",
-      "url": "https://github.com/banty153/cineghor-updates/releases/download/v1.3.39/CineGhor-phone-v1.3.37-vc51.apk",
-      "notes": "1. The app now opens directly on mobile and Wi-Fi networks without changing phone DNS settings.\n2. Old videos in Continue Watching now recover and play automatically without manual search.\n3. Fixed missing icons in the Watch by OTT section on the home screen.\n4. Improved playback link recovery and kept watchlist and sync working smoothly."
+      "size": 7340331,
+      "sha256": "3a0e44bfe0354d7dbf740514ef8908146deefc10c46be98e168d7ccc032b475e",
+      "url": "https://github.com/banty153/cineghor-updates/releases/download/v1.3.40/CineGhor-phone-v1.3.39-vc53.apk",
+      "notes": "1. Mandatory launch update prompt so users stay on the latest version.\n2. Live Dub API key now syncs from Phone to TV.\n3. Smooth YouTube-style swipe-down mini-player gesture, and closing PiP stops playback cleanly.\n4. Fixed duplicate entries in Watchlist.\n5. Modern loading screen, auto-hiding Live Dub badge, and improved download playback."
     },
     "tv": {
       "packageName": "com.cineghor.tv",
-      "versionName": "1.3.39",
-      "versionCode": 53,
+      "versionName": "1.3.40",
+      "versionCode": 54,
       "minSdk": 21,
-      "size": 10554170,
-      "sha256": "f5b4ed0670a5cec11b5cdac18feccf2c50fffc39af4f98d54690a730f1e08e17",
-      "url": "https://github.com/banty153/cineghor-updates/releases/download/v1.3.39/CineGhor-TV-v1.3.39-vc53.apk",
-      "notes": "1. The TV app now opens directly on ISP networks without changing device DNS settings.\n2. Old videos in Continue Watching now recover and play automatically without manual search.\n3. Fixed missing icons in the Watch by OTT section and TV menu.\n4. Includes the full-width update popup and TV update installation signing fix."
+      "size": 10634005,
+      "sha256": "64427db094444718efe2586410ae294a149f5c39194c763defe6e493128a2315",
+      "url": "https://github.com/banty153/cineghor-updates/releases/download/v1.3.40/CineGhor-TV-v1.3.40-vc54.apk",
+      "notes": "1. Mandatory launch update prompt so users stay on the latest version.\n2. Live Dub option added to TV player with Phone-to-TV Live Dub key sync.\n3. Fixed duplicate entries in Watchlist.\n4. Modern loading screen and cleaner interface."
     }
   }
 }
