@@ -13,13 +13,13 @@
     },
     "tv": {
       "packageName": "com.cineghor.tv",
-      "versionName": "1.3.40",
-      "versionCode": 54,
+      "versionName": "1.3.41",
+      "versionCode": 55,
       "minSdk": 21,
-      "size": 10634005,
-      "sha256": "64427db094444718efe2586410ae294a149f5c39194c763defe6e493128a2315",
-      "url": "https://github.com/banty153/cineghor-updates/releases/download/v1.3.40/CineGhor-TV-v1.3.40-vc54.apk",
-      "notes": "1. Mandatory launch update prompt so users stay on the latest version.\n2. Live Dub option added to TV player with Phone-to-TV Live Dub key sync.\n3. Fixed duplicate entries in Watchlist.\n4. Modern loading screen and cleaner interface."
+      "size": 10634300,
+      "sha256": "bbc9aceff9e5fec9cd81fa3f0bcb87a3355b2c46116cf8cb98fd9e0bc837ebf5",
+      "url": "https://github.com/banty153/cineghor-updates/releases/download/v1.3.41/CineGhor-TV-v1.3.41-vc55.apk",
+      "notes": "1. Fixed playback stopping and exiting to Home after 1-5 minutes on Fire TV / Android TV (bounded ExoPlayer buffer and reduced position-save churn).\n2. Mandatory launch update prompt so users stay on the latest version.\n3. Live Dub option added to TV player with Phone-to-TV key sync.\n4. Fixed duplicate entries in Watchlist."
     }
   }
 }
