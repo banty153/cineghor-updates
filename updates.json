@@ -3,23 +3,23 @@
   "channels": {
     "phone": {
       "packageName": "com.cineghor.mobile",
-      "versionName": "1.3.39",
-      "versionCode": 53,
+      "versionName": "1.3.40",
+      "versionCode": 54,
       "minSdk": 26,
-      "size": 7340331,
-      "sha256": "3a0e44bfe0354d7dbf740514ef8908146deefc10c46be98e168d7ccc032b475e",
-      "url": "https://github.com/banty153/cineghor-updates/releases/download/v1.3.40/CineGhor-phone-v1.3.39-vc53.apk",
-      "notes": "1. Mandatory launch update prompt so users stay on the latest version.\n2. Live Dub API key now syncs from Phone to TV.\n3. Smooth YouTube-style swipe-down mini-player gesture, and closing PiP stops playback cleanly.\n4. Fixed duplicate entries in Watchlist.\n5. Modern loading screen, auto-hiding Live Dub badge, and improved download playback."
+      "size": 7357395,
+      "sha256": "5d029d29d8e94f093581e95c5df4f6a1870d8180f41da1862b2ced67e45a5a7b",
+      "url": "https://github.com/banty153/cineghor-updates/releases/download/v1.3.42/CineGhor-phone-v1.3.40-vc54.apk",
+      "notes": "1. Fixed web series playback & crashes (dead HLS variant sanitizer, lazy ZIP fallback, episode-only/multi-entry ZIP support, and strict 1 -> 2 -> 3 source priority: Website Player -> Direct Download -> ZIP Pack).\n2. Fixed Airtel SIM / default DNS blank screen via TLS ClientHello split bypass.\n3. Hidden launch countdown promo banner.\n4. Added Share with friend APK option in Menu and About."
     },
     "tv": {
       "packageName": "com.cineghor.tv",
-      "versionName": "1.3.41",
-      "versionCode": 55,
+      "versionName": "1.3.42",
+      "versionCode": 56,
       "minSdk": 21,
-      "size": 10634300,
-      "sha256": "bbc9aceff9e5fec9cd81fa3f0bcb87a3355b2c46116cf8cb98fd9e0bc837ebf5",
-      "url": "https://github.com/banty153/cineghor-updates/releases/download/v1.3.41/CineGhor-TV-v1.3.41-vc55.apk",
-      "notes": "1. Fixed playback stopping and exiting to Home after 1-5 minutes on Fire TV / Android TV (bounded ExoPlayer buffer and reduced position-save churn).\n2. Mandatory launch update prompt so users stay on the latest version.\n3. Live Dub option added to TV player with Phone-to-TV key sync.\n4. Fixed duplicate entries in Watchlist."
+      "size": 10650097,
+      "sha256": "7d82c94cb9f02e60ce7d98c704e790705362ae93b48b94af820163471bef914b",
+      "url": "https://github.com/banty153/cineghor-updates/releases/download/v1.3.42/CineGhor-TV-v1.3.42-vc56.apk",
+      "notes": "1. Fixed web series playback & crashes (dead HLS variant sanitizer, lazy ZIP fallback, episode-only/multi-entry ZIP support, and strict 1 -> 2 -> 3 source priority: Website Player -> Direct Download -> ZIP Pack).\n2. Fixed Airtel / ISP TLS DPI reset via ClientHello split bypass.\n3. Hidden launch countdown promo banner.\n4. Added Share with friend APK option in Menu and About."
     }
   }
 }
