@@ -3,23 +3,23 @@
   "channels": {
     "phone": {
       "packageName": "com.cineghor.mobile",
-      "versionName": "1.3.40",
-      "versionCode": 54,
+      "versionName": "1.3.41",
+      "versionCode": 55,
       "minSdk": 26,
-      "size": 7357395,
-      "sha256": "5d029d29d8e94f093581e95c5df4f6a1870d8180f41da1862b2ced67e45a5a7b",
-      "url": "https://github.com/banty153/cineghor-updates/releases/download/v1.3.42/CineGhor-phone-v1.3.40-vc54.apk",
-      "notes": "1. Fixed web series playback & crashes (dead HLS variant sanitizer, lazy ZIP fallback, episode-only/multi-entry ZIP support, and strict 1 -> 2 -> 3 source priority: Website Player -> Direct Download -> ZIP Pack).\n2. Fixed Airtel SIM / default DNS blank screen via TLS ClientHello split bypass.\n3. Hidden launch countdown promo banner.\n4. Added Share with friend APK option in Menu and About."
+      "size": 7400172,
+      "sha256": "7352661093fb9f4ad9cb370d6546ff091ec2922c9b97cadf30eadeeee17a882a",
+      "url": "https://github.com/banty153/cineghor-updates/releases/download/v1.3.43/CineGhor-phone-v1.3.41-vc55.apk",
+      "notes": "1. Much faster loading, video playback & download speeds on Airtel SIM and Wi-Fi.\n2. Background & screen-off downloads: minimize the app or lock your phone while downloading without losing speed.\n3. Watch downloaded videos in MX Player, VLC, or other video apps using 'Play with External Player'.\n4. Kid's Mode: set a PIN in Menu to show only cartoons, anime & kid-safe series (PIN required to exit Just for Now or Turn Off).\n5. App Lock: protect CineGhor with a PIN & Fingerprint (lock on leaving, after 1 min, or after 5 min + Change/Remove PIN).\n6. Private Zone is hidden from the 3-line Menu and placed inside Category (with Show/Hide & PIN/Fingerprint Lock), alongside all 14 Collections, 24 Genres, 26 Languages, and smoother screen animations."
     },
     "tv": {
       "packageName": "com.cineghor.tv",
-      "versionName": "1.3.42",
-      "versionCode": 56,
+      "versionName": "1.3.43",
+      "versionCode": 57,
       "minSdk": 21,
-      "size": 10650097,
-      "sha256": "7d82c94cb9f02e60ce7d98c704e790705362ae93b48b94af820163471bef914b",
-      "url": "https://github.com/banty153/cineghor-updates/releases/download/v1.3.42/CineGhor-TV-v1.3.42-vc56.apk",
-      "notes": "1. Fixed web series playback & crashes (dead HLS variant sanitizer, lazy ZIP fallback, episode-only/multi-entry ZIP support, and strict 1 -> 2 -> 3 source priority: Website Player -> Direct Download -> ZIP Pack).\n2. Fixed Airtel / ISP TLS DPI reset via ClientHello split bypass.\n3. Hidden launch countdown promo banner.\n4. Added Share with friend APK option in Menu and About."
+      "size": 10698377,
+      "sha256": "4d6be6b953b69dff81ed20f2b17db483bb9806b1440fbf570ca7faf5db41de3c",
+      "url": "https://github.com/banty153/cineghor-updates/releases/download/v1.3.43/CineGhor-TV-v1.3.43-vc57.apk",
+      "notes": "1. Faster loading, smoother playback & reliable downloads on mobile data and Wi-Fi.\n2. Background downloads: downloads keep running safely even when the app is minimized or in standby.\n3. Watch downloaded videos in MX Player, VLC, or other local TV video players using 'Play with External Player'.\n4. Kid's Mode: set a PIN in Menu so only cartoons, anime & family animations appear (PIN required to exit).\n5. App Lock: lock the TV app with a PIN (remote number keys supported) — lock on leaving, after 1 min, or after 5 min.\n6. Private Zone is hidden from the 3-line Menu and moved into Genres & Language (with Show/Hide & PIN Lock), plus all 14 Collections, 24 Genres, and 26 Languages."
     }
   }
 }
